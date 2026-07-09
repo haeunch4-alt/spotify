@@ -1,0 +1,25 @@
+/* join css */
+body {background-color: #222;}
+#wrap {
+    border: 2px solid aqua;
+    width:420px; 
+    padding-top:100px;
+    margin:0 auto;
+}
+#wrap main{}
+#wrap main * {color:#fff;}
+#wrap main h1{width:150px; height: 41px; margin:0 auto; }
+#wrap main h1 img{width:100%;}
+#wrap main .tap_menu {
+    display: flex; flex-flow: row nowrap;
+    justify-content: center;
+    gap:60px;
+    padding-bottom:20px;
+    margin:24px;
+}
+#wrap main .tap_menu .signin{}
+#wrap main .tap_menu .signup{}
+#wrap main .tap_menu .active{
+    border-bottom: 1px solid #1ED760;
+    padding-bottom: 2px;
+}

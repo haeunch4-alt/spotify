@@ -1,0 +1,22 @@
+/* index css  */
+header {
+    background-color: #111;
+    height:80px;
+    display:flex; flex-flow: row nowrap; /* 메인축 가로 줄바꿈 없음 */
+    justify-content: space-between; /* 메인축정렬 간격자동 */
+    align-items: center; /* 교차축정렬 가운데 */
+    padding: 0 20px;
+}
+header * {color:#fff;}
+header h1 {width:32px;}
+header h1 a {}
+header h1 a img {width:100%;}
+header form {
+    display:flex;
+    flex-flow: row nowrap;
+}
+header .snb {
+    display:flex;
+    flex-flow: row nowrap;
+    gap:20px;
+}
