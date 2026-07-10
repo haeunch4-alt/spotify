@@ -6,20 +6,122 @@ body {background-color: #222;}
     padding-top:100px;
     margin:0 auto;
 }
-#wrap main{}
+#wrap main{
+    display: flex; flex-flow: column nowrap;
+    justify-content: center; align-items: center;
+}
 #wrap main * {color:#fff;}
 #wrap main h1{width:150px; height: 41px; margin:0 auto; }
 #wrap main h1 img{width:100%;}
-#wrap main .tap_menu {
+#wrap main .tab_menu {
     display: flex; flex-flow: row nowrap;
     justify-content: center;
     gap:60px;
     padding-bottom:20px;
     margin:24px;
 }
-#wrap main .tap_menu .signin{}
-#wrap main .tap_menu .signup{}
-#wrap main .tap_menu .active{
-    border-bottom: 1px solid #1ED760;
-    padding-bottom: 2px;
+#wrap main .tab_menu .signin{}
+#wrap main .tab_menu .signup{}
+#wrap main form {
+    display: flex; flex-flow: column nowrap;
+    justify-content: center; align-items: center;
+}
+#wrap main .tab_menu .active{
+    /* border-bottom: 1px solid #1ED760;
+    padding-bottom: 2px; */
+    position:relative;
+}
+#wrap main .tab_menu .active::after {
+    content:''; display:block;
+    width:60px; height:2px;
+    background:linear-gradient(90deg, transparent, #1ED760, transparent) ;
+    position:absolute; bottom:-5px; left:2px;
+}
+#wrap main .tab_menu .active::before {
+    content:''; display:block;
+    width:60px; height:7px;
+    position:absolute; bottom:1px; right:0px;
+    background-color:rgba(255, 255, 0, 0.5 );
+}
+/* -------------------r가입양식 */
+#wrap main form[name*=join] {
+    /* background-color: purple; */
+}
+#wrap main form[name*=join] h2 {
+    font-size: 0.875em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 400;
+}
+/* ===================== */
+#wrap main form[name=join_g] fieldset[class=email_join]{
+        /* display: flex; flex-flow: column nowrap; justify-content: center; align-items: center; */
+}
+#wrap main form[name=join_g] fieldset[class=email_join] input[type=email] {
+    width:350px; height:46px; padding:0 36px; 
+    border-radius: 3px;
+    border: 1px solid #aaa;
+    background-color:transparent ;
+    margin:8px 0 5px;
+}
+#wrap main form[name=join_g] fieldset[class=email_join] input[type=email]::placeholder {
+    color:#aaa;
+    font-size: 0.75em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 300;
+}
+form[name=join_g] fieldset[class=email_join] p .next {
+    width:350px; height:46px;
+    border-radius: 23px;
+    text-align: center;
+    background-color: #1ED760;
+    font-size: 0.875em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 500;
+    color:#000;
+
+}
+/* --------------------구글,애플로 가입하기 */
+#wrap main form[name*=join] .or_join a[href*=http]{
+    background-repeat: no-repeat;
+    width:350px; line-height:46px; 
+    border-radius: 23px;
+    border:1px solid #aaa;
+    display: block;
+    text-align: center;
+    background-position: 13px center;
+    font-size: 0.875em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 500;
+
+}
+#wrap main form[name*=join] .or_join p {
+    width:100%; text-align: center;
+    margin:7px 0 ;
+}
+#wrap main form[name*=join]  .or_join{
+    display: flex; flex-flow:column nowrap;
+    gap:5px;
+    padding:0 20px;
+    font-size: 0.75em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 300;
+}
+#wrap main form[name*=join] .or_join .google {
+    background-image:url(../images/google.svg); 
+
+}
+#wrap main form[name*=join] .or_join .apple {
+    background-image:url(../images/apple.svg);
+}
+/* ======================== */
+#wrap main >p {
+    color:#aaa; font-size: 0.75em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 300;
+    margin:50px 0 5px;
+}
+#wrap main .login_link {
+    font-size: 0.875em;
+    font-family: 'pretendard', '맑은 고딕';
+    font-weight: 500;
 }

@@ -15,28 +15,28 @@
     <div id="wrap">
         <main>
             <h1><a href="./index.html"><img src="./images/spotify_logo.png" alt="spotify"></a></h1>
-            <div class="tap_menu">
+            <div class="tab_menu">
                 <a href="./login.html" class="signin active" >SIGN IN</a>
                 <a href="./join.html" class="signup" >SIGN UP</a>
             </div>
-            <form method="post" name="id_pwd" action="#" class="login_form">
-                <div class="user_write">
-                    <input type="text" required id="id" placeholder="아이디를 입력하세요" >
+            <form method="post" name="login_frm" action="#" class="login_frm">
+                <fieldset class="login_write_g">
+                    <input type="text" required id="user_id" placeholder="아이디를 입력하세요" >
                     <!-- 위 text 한줄 글자 입력칸 (아이디, 이름, 닉네임, 주소, 추천이름, 주민등록번호앞, 강아지이름, 강이지정보 등) -->
-                    <input type="password" required id="pwd" placeholder="비밀번호를 입력하세요" >
+                    <input type="password" required id="user_pwd" placeholder="비밀번호를 입력하세요" >
                     <!-- (위) password 보안 글자 입력칸(비밀번호, 비번재입력, 주민번호뒷자리, 게시판 비밀글 등) -->
-                </div>
-                <div class="keep_login_g">
+                </fieldset>
+                <fieldset class="login_keep_g">
                     <button type="button" class="keep_login">
-                        <img src="#" alt="체크하기">
+                        <img src="#" alt="">
                         <span>로그인 상태 유지</span>
                     </button> 
-                </div>
-                <div class="login_search_g">
+                </fieldset>
+                <fieldset class="login_search_g">
                     <button type="button" class="login_btn">LOGIN</button><!-- button:button -->
                     <!-- (위) type=button (범용/모든기능가능), 자바스크립트 후처리로 모든 기능 가능 -->
                     <a href="#" class="find_pwd">비밀번호 찾기</a>
-                </div>
+                </fieldset>
             </form>
         </main>
     </div>

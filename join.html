@@ -11,19 +11,19 @@
     <link rel="stylesheet" href="./styles/join.css">
     <script src="./scripts/join.js" defer></script>
 </head>
-<body>
+<body> 
     <div id="wrap">
         <main>
             <h1><a href="./index.html"><img src="./images/spotify_logo.png" alt="spotify"></a></h1>
-            <div class="tap_menu">
+            <div class="tab_menu">
                 <a href="./login.html" class="signin">SIGN IN</a>
                 <a href="./join.html" class="signup active">SIGN UP</a>
             </div>
-            <form action="#" method="post" name="signup_g"><!-- form:post 보안이 필요한 폼 서버 -->
+            <form action="#" method="post" name="join_g"><!-- form:post 보안이 필요한 폼 서버 -->
                 <fieldset class="email_join"><!-- 로그인을 위한 입력그룹 fieldset == div -->
                     <legend>이메일주소</legend><!-- 자식 수로 세지 않기, 디자인에서 보이지 않는 의미적인 제목 용도 -->
                     <h2>이메일주소</h2>
-                    <p><input type="email" id="emain"required autofocus placeholder="name@domain.com" name="email"></p>
+                    <p><input type="email" id="email"required autofocus placeholder="name@domain.com" name="email"></p>
                     <!-- p 묶은 이유? input이 인라인이라 블록하고 형제가 될 수 없기 때문 -->
                     <!-- type=email, type=text 모두 맞음. 좀 더 의미적으로 연관된 대상선택을 권장함. -->
                     <!-- autofocus 속성은 html 한페이지당 딱 한번만 사용하기 (커서 자동으로 놓으니까) -->
@@ -32,10 +32,10 @@
                 <fieldset class="or_join">
                     <legend>가입하기</legend>
                     <p>또는</p>
-                    <a href="https://google.com/login" id="google_signup">Google로 가입하기</a>
+                    <a href="https://google.com/login" class="google">Google로 가입하기</a>
                     <!-- p+a가 될수있는 이유? a는  html에선 블록으로 처리가능, CSS에선 인라인 취급 -->
                     <!-- 외부 업체는 절대경로 https:// 로 연결하기 -->
-                    <a href="https://apple.com/login" id="apple_signup">Apple로 가입하기</a>
+                    <a href="https://apple.com/login" class="apple">Apple로 가입하기</a>
                 </fieldset>
             </form>
             <!-- 아래 p,a 는 왜 form 태그 밖인가? 서버전송 목적이 아닌 단순 이동링크이기 때문 -->
