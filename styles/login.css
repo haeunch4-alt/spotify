@@ -25,7 +25,7 @@ body {
     padding-bottom:60px;
     gap:60px;
     margin:24px 0;
-}
+} 
 #wrap main .tab_menu *{
     font-weight: 500;
 }
@@ -65,6 +65,7 @@ body {
     border-radius: 23px;
     padding:0 20px;
     margin-bottom:12px;
+    color:#000;
 }
 #wrap main form[name^=login] fieldset[class*=g] input[id^=user]:nth-child(2){margin:0;}
 #wrap main form[name^=login] fieldset[class*=g] input[id^=user]::placeholder{
@@ -77,4 +78,24 @@ body {
     border-radius:23px ;
     font-weight: 500px;
     margin-bottom: 12px;
+}
+/* 로그인 상태유지 디자인 */
+#wrap main form[name^=login] .login_keep_g {
+    background-color: purple;
+    display: flex; flex-flow:row nowrap !important;
+}
+#wrap main form[name^=login] .login_keep_g #keep_login_y {/* checkbox */
+    /* input:checkbox와 radio,select, option은 CSS 디자인 불가능 */
+    /* 다양한 디자인을 하기 위해선 배경이미지로 대체해서 보여줘야함 */
+    display:none;
+}
+#wrap main form[name^=login] .login_keep_g #keep_login_y:checked + label {
+    background-image:url(../images/check_on.svg);
+}
+/* 체크박스의 상태가 체크되면 옆 라벨의 배경이미지를 on 상태로 변경 */
+#wrap main form[name^=login] .login_keep_g label {
+    color:#fff;
+    background-image:url(../images/check_off.svg);
+    background-repeat: no-repeat;
+    padding-left:20px;
 }
